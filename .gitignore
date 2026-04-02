@@ -1,0 +1,59 @@
+# OpenClaw sensitive files
+MEMORY.md
+memory/
+TOOLS.md
+USER.md
+IDENTITY.md
+SOUL.md
+AGENTS.md
+HEARTBEAT.md
+BOOTSTRAP.md
+
+# Secrets and credentials
+*.key
+*.pem
+*.crt
+*.secret
+*.token
+*.password
+credentials*
+secret*
+token*
+password*
+.env
+.env.local
+.env.*.local
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Terraria server (large files)
+terraria-server/
+*.wld
+*.wld.bak
